@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <title>Dominó - Conheça o Jogo</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Acessibilidade - CSS */
+        .alto-contraste {
+            background-color: #000;
+            color: #fff;
+        }
+
+        body {
+            font-size: 16px;
+        }
+
+        .aumentar-fonte {
+            font-size: 1.2em;
+        }
+
+        .diminuir-fonte {
+            font-size: 0.8em;
+        }
+
+        .opcoes-acessibilidade {
+            display: none;
+            position: absolute;
+            right: 15px;
+            top: 20px;
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+        }
+
+        .apresenta-lista {
+            display: block;
+        }
+
+        .btn-acessibilidade {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background-color: #007bff;
+            color: white;
+            border-radius: 50%;
+            padding: 15px;
+            font-size: 1.5em;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+    <header class="p-5">
+        <nav class="container d-flex justify-content-between align-items-center">
+            <img src="img/dominó-logo.png" class="nav-img" loading="lazy" alt="Logo do site Dominó">
+            <ul class="nav mt-5">
+                <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                <li class="nav-item"><a class="nav-link" href="#regras">Regras</a></li>
+                <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container my-5">
+
+        <!-- Seção Início -->
+        <section id="inicio" class="my-5">
+            <div class="inicio-fundo d-flex justify-content-between align-items-center flex-wrap">
+                <div class="esquerda-conteudo">
+                    <h1 class="display-4 text-white fst-italic fw-bold">Bem-vindo ao Mundo do Dominó</h1>
+                    <img src="img/dominó-logo-2.png" class="mb-3" width="563" height="278" loading="lazy" alt="Logo Dominó">
+                    <a href="#regras" class="btn btn-primary btn-lg botao-inicio fw-semibold">Aprenda as Regras!</a>
+                </div>
+                <div class="text-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domino_set.jpg/800px-Domino_set.jpg" 
+                         alt="Conjunto de peças de dominó" 
+                         class="img-fluid rounded-4" 
+                         loading="lazy"
+                         style="max-width: 400px;">
+                    <p class="text-white small mt-2">
+                        Foto: <a href="https://commons.wikimedia.org/wiki/File:Domino_set.jpg" target="_blank" class="text-decoration-underline text-white">Wikimedia Commons</a> – Licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" class="text-decoration-underline text-white">CC BY-SA 4.0</a>.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção explicativa -->
+        <section id="regras" class="my-5 pt-6 secao-regras" tabindex="0" aria-label="Seção explicativa sobre as regras do dominó">
+            <div class="container d-flex align-items-center flex-wrap">
+                <div class="col-md-4 d-flex justify-content-center">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Domino_pieces.svg/320px-Domino_pieces.svg.png" 
+                         class="rounded-pill img-fluid" 
+                         alt="Peças de dominó" 
+                         loading="lazy">
+                </div>
+                <div class="col-md-8">
+                    <h2>Como Jogar Dominó?</h2>
+                    <p class="p-2">
+                        O dominó é um jogo de tabuleiro clássico jogado com peças retangulares, chamadas "dominos", que são divididas em dois quadrados. Cada quadrado contém um número de 0 a 6, com o objetivo de combinar as peças que possuem o mesmo número. O jogo pode ser jogado por 2 a 4 jogadores e a vitória ocorre quando um jogador consegue jogar todas as suas peças primeiro.
+                    </p>
+                    <p class="p-2">
+                        O jogo envolve estratégia e sorte, e é perfeito para reunir amigos e familiares em momentos de diversão. Você pode jogar dominó de diversas maneiras: o modo clássico ou com variações criativas.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" tabindex="0" aria-label="Seção de galeria de imagens">
+            <h2 class="text-center pt-5">Galeria de Imagens</h2>
+            <div class="container p-3 mt-3 fundo-galeria">
+                <div class="row justify-content-md-center">
+                    <div class="col-md-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Domino_set.jpg/640px-Domino_set.jpg" 
+                             class="img-fluid rounded-5" 
+                             alt="Conjunto de peças de dominó" 
+                             loading="lazy">
+                        <p class="text-center small mt-2">
+                            Foto: <a href="https://commons.wikimedia.org/wiki/File:Domino_set.jpg" target="_blank">Wikimedia Commons</a> – Licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+                        </p>
+                    </div>
+                    <div class="col-md-4">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Domino_pieces.svg/640px-Domino_pieces.svg.png" 
+                             class="img-fluid rounded-5" 
+                             alt="Peças de dominó" 
+                             loading="lazy">
+                        <p class="text-center small mt-2">
+                            Imagem: <a href="https://commons.wikimedia.org/wiki/File:Domino_pieces.svg" target="_blank">Wikimedia Commons</a> – Licença <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <div class="container p-5 d-flex justify-content-center">
+                <div class="col-md-8 col-lg-10 rounded-5 formulario">
+                    <h2 class="mb-3">Entre em Contato</h2>
+                    <form>
+                        <div class="form-group mb-3">
+                            <label for="nome">Nome</label>
+                            <input type="text" id="nome" name="nome" class="form-control rounded-3 mt-1" placeholder="Digite seu nome completo">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" class="form-control rounded-3 mt-1" placeholder="Digite seu email">
+                        </div>
+                        <div class="form-group mb-3">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mens
